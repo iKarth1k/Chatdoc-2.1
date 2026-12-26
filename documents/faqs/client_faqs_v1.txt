@@ -1,0 +1,44 @@
+BRANDSTORY DIGITAL - FREQUENTLY ASKED QUESTIONS (FAQ)
+Document ID: FAQ-001
+Version: 1.0
+Effective Date: 2025-02-01
+Category: FAQs
+Authoritative: true
+
+1. General and Engagement Questions
+
+Q: What types of clients does BrandStory Digital typically work with?
+A: BrandStory Digital partners primarily with B2B SaaS companies, D2C e-commerce brands, fintech startups, and mid-market enterprises across India and global English-speaking markets.
+
+Q: Is there a minimum lock-in period for monthly retainers?
+A: Starter and Growth plans have a recommended 3-month minimum engagement to achieve measurable campaign optimization, followed by rolling month-to-month billing. Enterprise engagements default to a 6-month initial term unless customized in the Statement of Work (SOW).
+
+Q: Does BrandStory Digital guarantee specific search engine rankings or revenue figures?
+A: No. Ethical digital marketing agencies cannot guarantee #1 Google rankings or fixed ROAS figures because search algorithms and auction dynamics are outside agency control. BrandStory Digital commits to transparent KPIs, agreed deliverable cadence, and continuous optimization.
+
+2. Billing and Plan Changes
+
+Q: Are advertising media budgets included in the retainer fee?
+A: No. Retainer fees cover strategy, execution, optimization, creative coordination, and reporting only. Paid media spend (Google Ads, Meta Ads, LinkedIn Ads) is billed directly by the respective ad platforms to the client's payment method.
+
+Q: Can we upgrade or downgrade our package mid-year?
+A: Yes. Upgrades take effect on the 1st day of the following month upon written confirmation. Downgrades require 30 calendar days written notice prior to the next billing cycle.
+
+Q: What payment methods are accepted?
+A: Bank transfer (NEFT/RTGS/IMPS), UPI for invoices under INR 1,00,000, and corporate card payments (international SWIFT wire transfer available for overseas clients).
+
+3. Reporting and Communication
+
+Q: How often do clients receive performance reports?
+A: Starter clients receive a monthly summary PDF report. Growth clients receive bi-weekly performance check-ins plus a live Looker Studio dashboard. Enterprise clients receive weekly optimization briefings, a live executive dashboard, and quarterly business reviews (QBRs).
+
+Q: Will we have a dedicated account manager?
+A: Dedicated account management is included in the Growth plan (shared pod lead) and the Enterprise plan (single named Senior Account Manager). Starter clients are supported by a pooled client success queue.
+
+Q: What tools are used for day-to-day collaboration?
+A: Slack or Microsoft Teams for communication (Growth and Enterprise), Notion or ClickUp for deliverable tracking, Google Drive for asset exchange, and Looker Studio for KPI dashboards.
+
+4. Scope Boundaries
+
+Q: Does BrandStory Digital provide 24/7 weekend customer support for end-users?
+A: No. Standard agency support runs Monday through Friday, 9:30 AM to 6:30 PM IST. We do not operate a 24/7 consumer call center or end-user helpdesk.

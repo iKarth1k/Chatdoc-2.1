@@ -1,0 +1,16 @@
+# Docker Qdrant vector database for ChatDoc 2.1.
+# Start (from project root): docker compose -f backend/docker-compose.yml up -d qdrant
+# Dashboard UI:              http://localhost:6333/dashboard
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: chatdoc-qdrant
+    restart: unless-stopped
+    ports:
+      - "6333:6333"   # REST API & Web Dashboard (/dashboard)
+      - "6334:6334"   # gRPC
+    volumes:
+      - ../data/qdrant_docker:/qdrant/storage
+    environment:
+      QDRANT__SERVICE__GRPC_PORT: 6334
